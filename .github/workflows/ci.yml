@@ -79,4 +79,4 @@ jobs:
           export AIRFLOW_HOME="$RUNNER_TEMP/airflow"
           export AIRFLOW__CORE__DAGS_FOLDER="$GITHUB_WORKSPACE/dags"
           airflow db migrate
-          python -c "from airflow.models import DagBag; b=DagBag(dag_folder='dags', include_examples=False); print('DAGs:', sorted(b.dags)); print('Erreurs:', b.import_errors);assert set(b.dags) == {'dataops_preparation', 'mlops_entrainement'} and not b.import_errors "
+          python -c "from airflow.models import DagBag; b=DagBag(dag_folder='dags'); print('DAGs:', sorted(b.dags)); print('Erreurs:', b.import_errors);assert set(b.dags) == {'dataops_preparation', 'mlops_entrainement'} and not b.import_errors "

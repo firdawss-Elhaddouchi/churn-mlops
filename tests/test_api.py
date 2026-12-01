@@ -18,7 +18,7 @@ def test_health():
     with TestClient(app) as client:
         response = client.get("/health")
     assert response.status_code == 200
-    assert response.json()["status"] == "ok"
+    assert response.json()["status"] == "wrong"
 
 
 def test_prediction_probability_is_valid():

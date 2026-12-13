@@ -1,0 +1,1 @@
+{"timestamp_utc": "2026-12-13T01:27:05.737142+00:00", "part_variables_derivees": 0.42857142857142855, "champion_version": 13, "auc_champion_train": 0.8280754108277044, "auc_champion_lot": 0.8238605310957869, "perte_auc": 0.004214879731917476, "seuil_derive": 0.3, "seuil_perte_auc": 0.05, "reentrainement": true, "decision": "reentrainer"}
